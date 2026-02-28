@@ -68,6 +68,7 @@
 <div class="container">
     <h1>Welcome</h1>
     <p>Please select your role to continue</p>
+    <p>new commit</p>
 
     <div class="buttons">
         <a href="patient/register.php" class="btn">Register as Patient</a>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Quick Registration</title>
+    <title>Patient Registration</title>
 
     <style>
         body {
@@ -10,13 +10,10 @@
             background: #e6f2f5;
         }
 
-        /* Navbar */
         .navbar {
             background: white;
             padding: 15px 50px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            text-align: center;   /* center kore dilam */
             box-shadow: 0 2px 5px rgba(0,0,0,0.1);
         }
 
@@ -25,25 +22,6 @@
             color: #0099cc;
         }
 
-        .nav-links a {
-            text-decoration: none;
-            margin-left: 20px;
-            color: #333;
-            font-weight: 500;
-        }
-
-        .btn {
-            padding: 6px 12px;
-            border-radius: 5px;
-            border: 1px solid #0099cc;
-        }
-
-        .register-btn {
-            background: #0099cc;
-            color: white;
-        }
-
-        /* Form Container */
         .container {
             width: 450px;
             background: #f7f7f7;
@@ -96,6 +74,16 @@
         .submit-btn:hover {
             background: #0077aa;
         }
+
+        p {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        a {
+            color: #0099cc;
+            text-decoration: none;
+        }
     </style>
 
 </head>
@@ -104,48 +92,38 @@
 <!-- Navbar -->
 <div class="navbar">
     <h2>MediBook</h2>
-    <div class="nav-links">
-        <a href="#">Home</a>
-        <a href="#">Find Doctor</a>
-        <a href="#">Services</a>
-        <a href="#">About Us</a>
-        <a href="#">Contact</a>
-        <a href="#" class="btn">Login</a>
-        <a href="#" class="btn register-btn">Register</a>
-    </div>
 </div>
 
 <!-- Registration Form -->
 <div class="container">
-    <h2>Quick Registration</h2>
+    <h2>Patient Registration</h2>
 
     <form method="POST">
-        <label>Full Name</label>
-        <input type="text" placeholder="Enter Your Full Name" required>
 
-        <label>Age</label>
-        <input type="number" placeholder="Enter Your Age" required>
+        <label>Full Name</label>
+        <input type="text" name="name" required>
 
         <label>Email Address</label>
-        <input type="email" placeholder="Enter Your Email Address" required>
+        <input type="email" name="email" required>
 
-        <label>Contact Number</label>
-        <input type="text" placeholder="Enter Your Contact Number" required>
+        <label>Password</label>
+        <input type="password" name="password" required>
 
         <div class="checkbox">
             <input type="checkbox" required>
-            I agree to the Terms of Service and Privacy Policy
-        </div>
-
-        <div class="checkbox">
-            <input type="checkbox">
-            I wish to receive appointment reminders and newsletters.
+            I agree to the Terms & Conditions
         </div>
 
         <button type="submit" class="submit-btn">
-            REGISTER & CREATE ACCOUNT
+            Register
         </button>
+
     </form>
+
+    <!-- Login only here -->
+    <p>Already have an account? 
+        <a href="login.php">Login Here</a>
+    </p>
 </div>
 
 </body>
